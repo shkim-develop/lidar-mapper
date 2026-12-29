@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LiDAR Mapper</title>
+<meta name="description" content="iPhone의 LiDAR로 방과 물건을 스캔하는 앱. An iPhone app that scans rooms and objects with LiDAR.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><img src="icon.png" alt=""><div><h1>LiDAR Mapper</h1><p>iPhone의 LiDAR로 방과 물건을 스캔해 3D와 도면으로 만듭니다.</p></div></header>
+<nav><a href="#en" lang="en">English</a><a href="privacy.html">개인정보 처리방침</a></nav>
+
+<ul class="shots">
+<li><img src="room-3d.jpg" width="640" height="1391" alt="색이 있는 점으로 만든 거실의 3D 화면"><span>방을 3D로</span></li>
+<li><img src="floor-plan.jpg" width="640" height="1391" alt="방 다섯 곳의 치수와 면적이 적힌 도면 화면"><span>치수가 있는 도면</span></li>
+<li><img src="pdf-export.jpg" width="640" height="1391" alt="도면 PDF를 미리 보고 내보내는 화면"><span>PDF로 내보내기</span></li>
+<li><img src="object-model.jpg" width="640" height="1391" alt="머그컵의 3D 모델과 크기를 보여 주는 화면"><span>물건을 3D 모델로</span></li>
+</ul>
+<p class="small">화면의 방과 물건은 예시로 만든 것입니다.</p>
+
+<div class="text">
+<h2>무엇을 하는 앱인가요</h2>
+<ul>
+<li><b>공간 스캔</b>: 방 안을 걸으며 비추면 실제 색이 있는 3D 점으로 만듭니다.</li>
+<li><b>도면</b>: 벽, 문, 창문을 찾아 치수와 면적이 있는 도면을 그립니다. 줄자로 잰 값으로 고치고 PDF로 내보낼 수 있습니다.</li>
+<li><b>물체 스캔</b>: 물건 주위를 돌며 찍어 3D 모델을 만들고 크기를 봅니다.</li>
+<li><b>단차 측정</b>: 두 면의 높이 차이를 여러 번 재서 보여 줍니다.</li>
+<li><b>파일 관리</b>: PLY, USDZ, PDF 파일로 보내고, PLY와 USDZ 파일을 가져옵니다.</li>
+</ul>
+<p>잰 값에는 오차가 있습니다. 시공용 정밀 도면이나 전문 측량을 대신하지 않습니다.</p>
+
+<h2>구글 드라이브는 왜 연결하나요</h2>
+<p>스캔 파일은 커서 휴대폰 공간을 많이 씁니다. 파일을 내 구글 드라이브에 보관하고, 다시 받거나 PC에서 열고 싶을 때만 연결합니다. 연결하지 않아도 스캔, 도면, 내보내기를 모두 쓸 수 있습니다.</p>
+<ul>
+<li>앱은 내 드라이브에 <b>LiDAR Mapper</b> 폴더를 만들고, 거기에 스캔 파일과 도면 PDF를 올리고 받습니다.</li>
+<li>앱이 직접 만든 파일만 볼 수 있습니다. 드라이브에 있는 다른 파일은 볼 수 없습니다.</li>
+<li>파일은 내 iPhone과 내 드라이브 사이에서만 오갑니다. 앱을 만든 사람에게는 전달되지 않습니다.</li>
+</ul>
+<p>자세한 내용은 <a href="privacy.html">개인정보 처리방침</a>에 있습니다.</p>
+
+<h2>쓸 수 있는 기기</h2>
+<p>LiDAR가 있는 iPhone(Pro 모델)과 iOS 17 이상이 필요합니다.</p>
+<p class="note">개인이 만들고 있는 앱이며, 아직 App Store에 공개하지 않았습니다.</p>
+
+<section lang="en" id="en">
+<h2>What is LiDAR Mapper?</h2>
+<p>LiDAR Mapper is an iPhone app that scans rooms and objects with the LiDAR sensor and turns them into 3D scans and floor plans.</p>
+<ul>
+<li><b>Room scan</b>: walk around a room to capture it as a full-color 3D point cloud.</li>
+<li><b>Floor plan</b>: the app finds walls, doors and windows and draws a plan with dimensions and areas. Correct it with your own measurements and export it as a PDF.</li>
+<li><b>Object scan</b>: photograph an object from all sides to build a 3D model with its size.</li>
+<li><b>Step measurement</b>: measure the height difference between two surfaces.</li>
+<li><b>Files</b>: export PLY, USDZ and PDF files, and import PLY and USDZ files.</li>
+</ul>
+<p>Measurements contain errors. The app does not replace professional surveying or construction drawings.</p>
+<h2>Why does it connect to Google Drive?</h2>
+<p>Scan files are large. Connect Google Drive only if you want to keep them in your own Drive, download them again, or open them on a computer. Scanning, floor plans and export all work without it.</p>
+<ul>
+<li>The app creates a folder named <b>LiDAR Mapper</b> in your Drive, and uploads and downloads your scans and floor plan PDFs there.</li>
+<li>It can only see files that it created. It cannot see anything else in your Drive.</li>
+<li>Files travel only between your iPhone and your Drive. The developer never receives them.</li>
+</ul>
+<p>See the <a href="privacy.html#en">privacy policy</a> for details.</p>
+<h2>Requirements</h2>
+<p>An iPhone with LiDAR (Pro models) and iOS 17 or later. LiDAR Mapper is a personal project and is not on the App Store yet.</p>
+</section>
+</div>
+<footer>문의 Contact: <a href="mailto:shkim.develop@gmail.com">shkim.develop@gmail.com</a></footer>
+</main>
+</body>
+</html>
